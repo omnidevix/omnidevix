@@ -8,7 +8,7 @@
 
 *Building fast, modern & scalable websites for businesses*
 
-[![Website](https://img.shields.io/badge/Website-F5A623?style=for-the-badge&logo=vercel&logoColor=white)](https://omni-devix.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/omnidevix/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/omnidevix/) [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/OmniDevixTech) [![Email](https://img.shields.io/badge/Email-F5A623?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omnidevix@gmail.com)
+[![Website](https://img.shields.io/badge/Website-F5A623?style=for-the-badge&logo=vercel&logoColor=white)](https://www.omnidevix.com/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/omnidevix/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/omnidevix/) [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/OmniDevixTech) [![Email](https://img.shields.io/badge/Email-F5A623?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omnidevix@gmail.com)
 
 ---
 

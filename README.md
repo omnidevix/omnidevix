@@ -26,7 +26,7 @@
 │  Based in   ............  New Delhi, India              │
 │  Available  ............  Worldwide (Remote)            │
 │  Email      ............  omnidevix@gmail.com           │
-│  Website    ............  omni-devix.vercel.app         │
+│  Website    ............  omnidevix.com                 │
 │─────────────────────────────────────────────────────────│
 │  Speciality ............  Web Development               │
 │  Style      ............  Minimal, Modern, Premium      │
